@@ -18,3 +18,43 @@ This is '''thicc''' text.
 <s>Strike 1</s>
 
 <u>Underscoring</u>
+
+
+<source lang="python">
+def quick_sort(arr):
+	less = []
+	pivot_list = []
+	more = []
+	if len(arr) <= 1:
+		return arr
+	else:
+		pass
+‎</source>
+
+
+<syntaxhighlight lang="haskell">
+import Text.Parsec      -- has general parsing utility functions
+import Text.Parsec.Char -- contains specific basic combinators
+type Parser = Stream s m Char => ParsecT s u m String
+
+parser :: Parser
+parser = string "hello"
+
+main :: IO ()
+main = print (parse parser "<test>" "hello world")
+-- prints 'Right "hello"'
+</syntaxhighlight>
+
+<!-- http://www.mediawiki.org/wiki/Extension:SyntaxHighlight_GeSHi -->
+<source lang="haskell">
+import Text.Parsec      -- has general parsing utility functions
+import Text.Parsec.Char -- contains specific basic combinators
+type Parser = Stream s m Char => ParsecT s u m String
+
+parser :: Parser
+parser = string "hello"
+
+main :: IO ()
+main = print (parse parser "<test>" "hello world")
+-- prints 'Right "hello"'
+</source>
