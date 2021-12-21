@@ -1,0 +1,20 @@
+= Front page =
+
+This is ''italicised'' text.
+
+This is '''thicc''' text.
+
+'''''This is both of the above.'''''
+
+==Level 2==
+===Level 3===
+====Level 4====
+=====Level 5=====
+======Level 6======
+
+* [https://www.wikipedia.org/ Wikipedia]
+* [https://en.wikipedia.org/wiki/Help:Cheatsheet Wikitext cheatsheet]
+
+<s>Strike 1</s>
+
+<u>Underscoring</u>
