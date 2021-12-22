@@ -1,4 +1,8 @@
+<u>What</u>
+
 = Front page =
+
+[[File: | thumb | upright | right | alt= | caption ]]
 
 This is ''italicised'' text.
 
@@ -19,42 +23,30 @@ This is '''thicc''' text.
 
 <u>Underscoring</u>
 
+<tt>Mono</tt>
 
-<source lang="python">
-def quick_sort(arr):
-	less = []
-	pivot_list = []
-	more = []
-	if len(arr) <= 1:
-		return arr
-	else:
-		pass
-‎</source>
+<key>⌥</key>
 
+==Refs and shit==
+Hello<ref name="LoC">[https://www.loc.gov/about/ Library of Congress]</ref> World!<ref>https://www.w3.org/</ref>
+Hello again!<ref name="LoC" /><ref>Perry's Handbook, Sixth Edition, McGraw-Hill Co., 1984.</ref>
 
-<syntaxhighlight lang="haskell">
-import Text.Parsec      -- has general parsing utility functions
-import Text.Parsec.Char -- contains specific basic combinators
-type Parser = Stream s m Char => ParsecT s u m String
+The following <source lang="python" inline>lambda x: x * 2</source> is a [[w:Lambda (programming)|lambda expression]] in Python.
 
-parser :: Parser
-parser = string "hello"
+<source lang="shellcheckrc">
+shell=sh
+external-sources=true
 
-main :: IO ()
-main = print (parse parser "<test>" "hello world")
--- prints 'Right "hello"'
-</syntaxhighlight>
+# Optional checks
+enable=avoid-nullary-conditions
+enable=check-extra-masked-returns
+enable=deprecate-which
+enable=require-double-brackets
 
-<!-- http://www.mediawiki.org/wiki/Extension:SyntaxHighlight_GeSHi -->
-<source lang="haskell">
-import Text.Parsec      -- has general parsing utility functions
-import Text.Parsec.Char -- contains specific basic combinators
-type Parser = Stream s m Char => ParsecT s u m String
+# Solaris 8-9 compatibility
+disable=SC2006  # Don't suggest $(…) instead of `…`
+disable=SC2021  # Ignore bracketed tr(1) ranges
 
-parser :: Parser
-parser = string "hello"
-
-main :: IO ()
-main = print (parse parser "<test>" "hello world")
--- prints 'Right "hello"'
+# Don't suggest explicit “-n” operators in tests
+disable=SC2244
 </source>
