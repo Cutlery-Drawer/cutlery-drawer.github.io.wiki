@@ -1,0 +1,1 @@
+This is presumably what a custom sidebar looks like.
