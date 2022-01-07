@@ -10,6 +10,6 @@
 # Second item
 ## Sub item
 
-Link to [[AsciiDoc-Test]]
+Link to [[AsciiDoc]]
 [[link_address|link text]]
 
