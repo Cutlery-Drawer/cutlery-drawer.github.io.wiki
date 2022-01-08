@@ -11,10 +11,12 @@ Plain text
 
 _Italic text_
 
-+Monospace text+
++Monospace+ (Plusses… correct?)
+
+`Monospace` (Backticks… incorrect?)
 
 ==== Super/subscripts
-^Superscript^~Subscript~
+^Superscript^/~Subscript~
 
 === Symbols
 Node.js (R)
