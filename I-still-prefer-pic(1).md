@@ -1,4 +1,4 @@
-<source lang="mermaid">
+```mermaid
 sequenceDiagram
 	participant dotcom
 	participant iframe
@@ -9,9 +9,9 @@ sequenceDiagram
 	iframe->>dotcom: iframe ready
 	dotcom->>iframe: set mermaid data on iframe
 	iframe->>iframe: render mermaid
-</source>
+```
 
-<source lang="mermaid">
+```mermaid
 flowchart LR;
 	A-->B;
 	B-->C;
@@ -20,4 +20,4 @@ flowchart LR;
 	click B "http://www.github.com" "This is a tooltip for a link"
 	click A call callback() "Tooltip for a callback"
 	click B href "http://www.github.com" "This is a tooltip for a link"
-</source>
+```
