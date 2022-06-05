@@ -1,3 +1,9 @@
+<pre lang="mermaid">
+graph TD;
+    A-->B;
+    B-->C;
+</pre>
+
 _Emphasis_
 
 *Strength*
